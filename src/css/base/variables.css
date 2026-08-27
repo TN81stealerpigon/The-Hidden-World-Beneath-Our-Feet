@@ -1,0 +1,164 @@
+/* ═══════════════════════════════════════════════════
+   MYCELIUM — Design Tokens
+   The sacred color palette and spacing system
+   ═══════════════════════════════════════════════════ */
+
+:root {
+  /* ─── Deep Mystical Purples (Foundation) ──────── */
+  --plum: #6B2D5C;
+  --plum-deep: #4A1E40;
+  --indigo: #1B0F2E;
+  --abyss: #0A0618;
+  --void: #05030D;
+
+  /* ─── Bioluminescent Accents (Magic) ──────────── */
+  --cyan: #00F0FF;
+  --cyan-soft: #7FF7FF;
+  --teal: #00FFC8;
+  --teal-muted: #00D4A8;
+  --glow-cyan: rgba(0, 240, 255, 0.12);
+  --glow-cyan-strong: rgba(0, 240, 255, 0.25);
+  --glow-teal: rgba(0, 255, 200, 0.10);
+
+  /* ─── Warm Organic Tones (Grounding) ──────────── */
+  --gold: #D4AF37;
+  --gold-soft: #E8C95A;
+  --amber: #FFB84D;
+  --brown: #8B5E3C;
+  --brown-deep: #5C3D28;
+
+  /* ─── Rare Intense Moments (Sparks) ───────────── */
+  --magic-pink: #FF2E88;
+  --plasma-orange: #FF6B35;
+  --electric-lime: #A8FF00;
+
+  /* ─── Surface Colors ──────────────────────────── */
+  --surface-0: var(--void);
+  --surface-1: var(--abyss);
+  --surface-2: #0E0A20;
+  --surface-3: #150F2E;
+  --surface-4: #1E1640;
+  --surface-card: rgba(14, 10, 32, 0.7);
+  --surface-glass: rgba(10, 6, 24, 0.6);
+
+  /* ─── Text Colors ─────────────────────────────── */
+  --text-primary: #F0EDE6;
+  --text-secondary: #A09B8F;
+  --text-muted: #5C5850;
+  --text-accent: var(--cyan);
+
+  /* ─── Border Colors ───────────────────────────── */
+  --border-subtle: rgba(255, 255, 255, 0.04);
+  --border-default: rgba(255, 255, 255, 0.07);
+  --border-hover: rgba(0, 240, 255, 0.2);
+  --border-accent: rgba(0, 240, 255, 0.4);
+
+  /* ─── Gradients ───────────────────────────────── */
+  --grad-cosmic: linear-gradient(135deg, #0A0618 0%, #1B0F2E 40%, #4A1E40 100%);
+  --grad-bioluminescent: linear-gradient(135deg, #00F0FF 0%, #00FFC8 50%, #A8FF00 100%);
+  --grad-spore-drift: linear-gradient(90deg, transparent, var(--gold), transparent);
+  --grad-twilight: linear-gradient(180deg, var(--void) 0%, var(--indigo) 30%, var(--plum-deep) 60%, var(--abyss) 100%);
+  --grad-mystic-radial: radial-gradient(ellipse at 30% 50%, rgba(107, 45, 92, 0.15) 0%, transparent 70%);
+  --grad-glow: radial-gradient(circle, var(--glow-cyan) 0%, transparent 70%);
+
+  /* ─── Typography ──────────────────────────────── */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-accent: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* ─── Font Sizes (Fluid) ──────────────────────── */
+  --text-xs: clamp(0.7rem, 0.65rem + 0.25vw, 0.75rem);
+  --text-sm: clamp(0.8rem, 0.75rem + 0.25vw, 0.875rem);
+  --text-base: clamp(0.9rem, 0.85rem + 0.25vw, 1rem);
+  --text-lg: clamp(1rem, 0.9rem + 0.5vw, 1.2rem);
+  --text-xl: clamp(1.15rem, 1rem + 0.75vw, 1.5rem);
+  --text-2xl: clamp(1.4rem, 1.1rem + 1.5vw, 2rem);
+  --text-3xl: clamp(1.8rem, 1.3rem + 2.5vw, 2.8rem);
+  --text-4xl: clamp(2.2rem, 1.5rem + 3.5vw, 4rem);
+  --text-5xl: clamp(2.8rem, 1.8rem + 5vw, 5.5rem);
+  --text-hero: clamp(3rem, 2rem + 6vw, 7rem);
+
+  /* ─── Font Weights ────────────────────────────── */
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* ─── Line Heights ────────────────────────────── */
+  --leading-tight: 1.05;
+  --leading-snug: 1.2;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.8;
+
+  /* ─── Letter Spacing ──────────────────────────── */
+  --tracking-tighter: -0.03em;
+  --tracking-tight: -0.015em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.05em;
+  --tracking-wider: 0.1em;
+  --tracking-widest: 0.2em;
+
+  /* ─── Spacing Scale ───────────────────────────── */
+  --space-2xs: 0.125rem;
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --space-5xl: 8rem;
+  --space-6xl: 12rem;
+
+  /* ─── Layout ──────────────────────────────────── */
+  --container-max: 1200px;
+  --container-wide: 1400px;
+  --container-narrow: 800px;
+  --nav-height: 72px;
+  --section-padding: clamp(4rem, 8vw, 8rem);
+
+  /* ─── Border Radius ───────────────────────────── */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* ─── Shadows ─────────────────────────────────── */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 16px 64px rgba(0, 0, 0, 0.6);
+  --shadow-glow-cyan: 0 0 30px var(--glow-cyan-strong);
+  --shadow-glow-teal: 0 0 30px var(--glow-teal);
+
+  /* ─── Easing Curves (Organic) ─────────────────── */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-organic: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-breath: cubic-bezier(0.45, 0, 0.55, 1);
+
+  /* ─── Transitions ─────────────────────────────── */
+  --duration-fast: 150ms;
+  --duration-base: 300ms;
+  --duration-slow: 600ms;
+  --duration-glacial: 1000ms;
+
+  --transition-fast: var(--duration-fast) var(--ease-out-quart);
+  --transition-base: var(--duration-base) var(--ease-out-expo);
+  --transition-slow: var(--duration-slow) var(--ease-out-expo);
+  --transition-glacial: var(--duration-glacial) var(--ease-out-expo);
+
+  /* ─── Z-Index Scale ───────────────────────────── */
+  --z-below: -1;
+  --z-base: 1;
+  --z-above: 10;
+  --z-nav: 100;
+  --z-overlay: 200;
+  --z-modal: 300;
+  --z-cursor: 9999;
+}

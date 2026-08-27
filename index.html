@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mycelium — The Hidden World of Psilocybin</title>
+    <meta name="description" content="Explore the fascinating world of psilocybin mushrooms through scientific research, historical context, and educational resources. Learn about the chemistry, species, and therapeutic potential of these remarkable fungi.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="src/css/base/variables.css">
+    <link rel="stylesheet" href="src/css/base/reset.css">
+    <link rel="stylesheet" href="src/css/base/typography.css">
+    <link rel="stylesheet" href="src/css/animations/keyframes.css">
+    <link rel="stylesheet" href="src/css/animations/transitions.css">
+    <link rel="stylesheet" href="src/css/components/navigation.css">
+    <link rel="stylesheet" href="src/css/components/hero.css">
+    <link rel="stylesheet" href="src/css/components/sections.css">
+    <link rel="stylesheet" href="src/css/components/cards.css">
+    <link rel="stylesheet" href="src/css/components/gallery.css">
+    <link rel="stylesheet" href="src/css/components/species.css">
+    <link rel="stylesheet" href="src/css/components/footer.css">
+    <link rel="stylesheet" href="src/css/components/buttons.css">
+</head>
+<body>
+    <!-- Grain Overlay -->
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+    <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+    <!-- Skip to Content -->
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- Navigation -->
+    <nav class="nav" id="mainNav" role="navigation" aria-label="Main navigation">
+        <div class="nav__container">
+            <a href="#hero" class="nav__brand" data-magnetic>
+                <span class="nav__icon" aria-hidden="true">◈</span>
+                <span class="nav__logo">MYCELIUM</span>
+            </a>
+            
+            <ul class="nav__links">
+                <li><a href="#origin" class="nav__link" data-magnetic>Origin</a></li>
+                <li><a href="#science" class="nav__link" data-magnetic>Science</a></li>
+                <li><a href="#species" class="nav__link" data-magnetic>Species</a></li>
+                <li><a href="#experience" class="nav__link" data-magnetic>Experience</a></li>
+                <li><a href="#gallery" class="nav__link" data-magnetic>Gallery</a></li>
+            </ul>
+
+            <button class="nav__burger" id="navBurger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true" role="dialog" aria-label="Mobile navigation menu">
+        <ul class="mobile-menu__links">
+            <li><a href="#origin" class="mobile-menu__link" data-magnetic>Origin</a></li>
+            <li><a href="#science" class="mobile-menu__link" data-magnetic>Science</a></li>
+            <li><a href="#species" class="mobile-menu__link" data-magnetic>Species</a></li>
+            <li><a href="#experience" class="mobile-menu__link" data-magnetic>Experience</a></li>
+            <li><a href="#gallery" class="mobile-menu__link" data-magnetic>Gallery</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+            <canvas id="heroParticles" class="hero__particles" aria-hidden="true"></canvas>
+            
+            <div class="hero__bg" aria-hidden="true">
+                <div class="hero__bg-image" style="background-image: url('https://images.pexels.com/photos/10808021/pexels-photo-10808021.jpeg?auto=compress&cs=tinysrgb&w=1920')"></div>
+                <div class="hero__bg-gradient"></div>
+            </div>
+
+            <div class="hero__content">
+                <div class="hero__tag" data-reveal>
+                    <span class="hero__tag-line" aria-hidden="true"></span>
+                    <span class="hero__tag-text">Educational Exploration</span>
+                </div>
+                
+                <h1 class="hero__title" id="hero-title" data-reveal>
+                    <span class="hero__title-line">The Hidden</span>
+                    <span class="hero__title-line hero__title-line--accent">World Beneath</span>
+                    <span class="hero__title-line">Our Feet</span>
+                </h1>
+                
+                <p class="hero__subtitle" data-reveal>
+                    Beneath every footstep lies an ancient network of mycelium — the living thread connecting forests, feeding ecosystems, and housing some of nature's most extraordinary compounds.
+                </p>
+                
+                <div class="hero__scroll" aria-hidden="true">
+                    <div class="hero__scroll-line"></div>
+                    <span>Scroll to explore</span>
+                </div>
+            </div>
+
+            <div class="hero__frame-corner hero__frame-corner--tl" aria-hidden="true"></div>
+            <div class="hero__frame-corner hero__frame-corner--tr" aria-hidden="true"></div>
+            <div class="hero__frame-corner hero__frame-corner--bl" aria-hidden="true"></div>
+            <div class="hero__frame-corner hero__frame-corner--br" aria-hidden="true"></div>
+        </section>
+
+        <!-- Origin Section -->
+        <section class="section" id="origin" aria-labelledby="origin-title">
+            <div class="section__container">
+                <div class="section__label" data-reveal>01 — Origin</div>
+                
+                <div class="intro__grid">
+                    <div class="intro__grid-left" data-reveal>
+                        <h2 class="section__title" id="origin-title">
+                            Ancient Fungi,<br><em>Timeless Wisdom</em>
+                        </h2>
+                    </div>
+                    
+                    <div class="intro__grid-right" data-reveal>
+                        <p>
+                            For over 7,000 years, indigenous cultures across Mesoamerica have revered psilocybin mushrooms as sacred sacraments. The Mazatec healers of Oaxaca, Mexico, developed intricate ceremonial practices called <em>veladas</em> — nighttime rituals where these fungi were used for divination, healing, and spiritual communion with the natural world.
+                        </p>
+                        <p>
+                            Archaeological evidence suggests even deeper roots. Cave paintings in Tassili n'Ajjer, Algeria, dating back to 5,000 BCE, depict what researchers believe to be the earliest known representation of psychedelic mushroom use — a shaman figure surrounded by mushroom-like forms.
+                        </p>
+                        <p>
+                            The Western world's introduction came in 1957 when R. Gordon Wasson published his groundbreaking account in <em>Life</em> magazine, detailing his participation in a velada ceremony led by María Sabina, a Mazatec <em>curandera</em>. This article forever changed humanity's understanding of these remarkable fungi.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="intro__image-band" data-reveal>
+                    <div class="intro__image-track">
+                        <img src="https://images.pexels.com/photos/10808021/pexels-photo-10808021.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Psilocybin mushroom growing in natural forest environment" loading="lazy">
+                        <img src="https://images.pexels.com/photos/35280947/pexels-photo-35280947.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Cluster of wild mushrooms emerging from forest floor" loading="lazy">
+                        <img src="https://images.pexels.com/photos/15249559/pexels-photo-15249559.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Detailed close-up of mushroom gills and cap structure" loading="lazy">
+                        <img src="https://images.pexels.com/photos/35616912/pexels-photo-35616912.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Fungi specimen in controlled laboratory setting" loading="lazy">
+                        <img src="https://images.pexels.com/photos/28799647/pexels-photo-28799647.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Mycelium network spreading through organic substrate" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section class="section quote-section" data-reveal>
+            <div class="quote-section__container">
+                <span class="quote-section__mark" aria-hidden="true">"</span>
+                <blockquote class="quote-section__text">
+                    The psilocybin mushroom is not just a fungus — it is a doorway into the deepest architectures of the human mind.
+                </blockquote>
+                <cite class="quote-section__author">— Terence McKenna</cite>
+            </div>
+        </section>
+
+        <!-- Science Section -->
+        <section class="section" id="science" aria-labelledby="science-title">
+            <div class="section__container">
+                <div class="section__label" data-reveal>02 — The Science</div>
+                <h2 class="section__title" data-reveal id="science-title">
+                    Chemistry of<br><em>Consciousness</em>
+                </h2>
+
+                <div class="science__hero" data-reveal>
+                    <img src="https://images.pexels.com/photos/28884147/pexels-photo-28884147.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Microscopic view of fungal spores and cellular structures" loading="lazy">
+                    <div class="science__hero-overlay"></div>
+                    <p class="science__hero-caption">Microscopic visualization of psilocybin-producing fungal structures</p>
+                </div>
+
+                <div class="science__grid">
+                    <div class="science__card" data-magnetic data-reveal>
+                        <div class="science__card-header">
+                            <span class="science__card-number" aria-hidden="true">01</span>
+                            <h3 class="science__card-title">Psilocybin</h3>
+                        </div>
+                        <p class="science__card-formula">C₁₂H₁₇N₂O₄P</p>
+                        <p class="science__card-text">
+                            A naturally occurring prodrug that, upon ingestion, is rapidly dephosphorylated by alkaline phosphatase enzymes into its pharmacologically active form: psilocin. This indole alkaloid belongs to the tryptamine family, sharing structural similarities with serotonin.
+                        </p>
+                    </div>
+
+                    <div class="science__card" data-magnetic data-reveal>
+                        <div class="science__card-header">
+                            <span class="science__card-number" aria-hidden="true">02</span>
+                            <h3 class="science__card-title">Serotonin Receptors</h3>
+                        </div>
+                        <p class="science__card-formula">5-HT₂A Binding</p>
+                        <p class="science__card-text">
+                            Psilocin primarily binds to serotonin 5-HT₂A receptors in the prefrontal cortex — the brain region responsible for cognition, perception, and mood regulation. This binding disrupts the Default Mode Network, producing profound alterations in consciousness and perception.
+                        </p>
+                    </div>
+
+                    <div class="science__card" data-magnetic data-reveal>
+                        <div class="science__card-header">
+                            <span class="science__card-number" aria-hidden="true">03</span>
+                            <h3 class="science__card-title">Neuroplasticity</h3>
+                        </div>
+                        <p class="science__card-formula">BDNF Upregulation</p>
+                        <p class="science__card-text">
+                            Groundbreaking research from Yale and Imperial College London demonstrates that psilocybin promotes significant neuroplasticity — stimulating the growth of new neural connections and dendritic spines. Clinical trials show sustained reductions in treatment-resistant depression.
+                        </p>
+                    </div>
+
+                    <div class="science__card" data-magnetic data-reveal>
+                        <div class="science__card-header">
+                            <span class="science__card-number" aria-hidden="true">04</span>
+                            <h3 class="science__card-title">Default Mode Network</h3>
+                        </div>
+                        <p class="science__card-formula">DMN Modulation</p>
+                        <p class="science__card-text">
+                            The Default Mode Network (DMN) governs self-referential thought and the ego's sense of self. Psilocybin temporarily disrupts this network, producing the phenomenon known as "ego dissolution" — a profound experience of interconnectedness that participants often describe as deeply meaningful.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Species Section -->
+        <section class="section" id="species" aria-labelledby="species-title">
+            <div class="section__container">
+                <div class="section__label" data-reveal>03 — The Species</div>
+                <h2 class="section__title" data-reveal id="species-title">
+                    A Taxonomy of<br><em>Wonder</em>
+                </h2>
+
+                <div class="species__list">
+                    <!-- Species 1: Psilocybe cubensis -->
+                    <article class="species__item" data-reveal>
+                        <div class="species__item-image">
+                            <img src="https://images.pexels.com/photos/10808021/pexels-photo-10808021.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Psilocybe cubensis mushroom specimens showing characteristic golden-brown caps" loading="lazy">
+                        </div>
+                        <div class="species__item-content">
+                            <span class="species__item-tag">Most Common</span>
+                            <h3 class="species__item-name">Psilocybe cubensis</h3>
+                            <p class="species__item-description">
+                                The most widely recognized and cultivated psilocybin species globally. Distinguished by its golden-brown convex cap and sturdy white stipe, <em>P. cubensis</em> thrives in tropical and subtropical environments worldwide. Contains approximately 0.6–1.0% psilocybin by dry weight, making it a relatively moderate species in terms of potency.
+                            </p>
+                            <div class="species__item-meta">
+                                <span class="species__item-stat">0.6–1.0% Psilocybin</span>
+                                <span class="species__item-stat">Global Tropics</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Species 2: Psilocybe semilanceata -->
+                    <article class="species__item species__item--reverse" data-reveal>
+                        <div class="species__item-image">
+                            <img src="https://images.pexels.com/photos/35280947/pexels-photo-35280947.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Psilocybe semilanceata Liberty Cap mushrooms with distinctive conical caps" loading="lazy">
+                        </div>
+                        <div class="species__item-content">
+                            <span class="species__item-tag">Most Potent</span>
+                            <h3 class="species__item-name">Psilocybe semilanceata</h3>
+                            <p class="species__item-description">
+                                Known commonly as the "Liberty Cap," <em>P. semilanceata</em> is a small but remarkably potent species native to Europe and North America. Its distinctive conical cap with a pointed umbo makes it easily identifiable. Found in grassland and pasture habitats, it contains 1.0–1.8% psilocybin — among the highest of any naturally occurring species.
+                            </p>
+                            <div class="species__item-meta">
+                                <span class="species__item-stat">1.0–1.8% Psilocybin</span>
+                                <span class="species__item-stat">Europe & North America</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Species 3: Psilocybe azurescens -->
+                    <article class="species__item" data-reveal>
+                        <div class="species__item-image">
+                            <img src="https://images.pexels.com/photos/15249559/pexels-photo-15249559.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Psilocybe azurescens mushrooms found along Oregon coastline" loading="lazy">
+                        </div>
+                        <div class="species__item-content">
+                            <span class="species__item-tag">Record Holder</span>
+                            <h3 class="species__item-name">Psilocybe azurescens</h3>
+                            <p class="species__item-description">
+                                First documented in 1979 along the Oregon coast near Cannon Beach, <em>P. azurescens</em> holds the distinction of being the most potent psilocybin mushroom ever analyzed. Thriving in coastal dune grasses and decaying wood, this species can contain up to 1.78% psilocybin by dry weight — nearly twice the concentration of many other species.
+                            </p>
+                            <div class="species__item-meta">
+                                <span class="species__item-stat">Up to 1.78% Psilocybin</span>
+                                <span class="species__item-stat">Oregon Coast, USA</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Parallax Section -->
+        <section class="section parallax-section" data-reveal>
+            <div class="parallax-section__bg" aria-hidden="true">
+                <div class="parallax-section__bg-image" style="background-image: url('https://images.pexels.com/photos/35280949/pexels-photo-35280949.jpeg?auto=compress&cs=tinysrgb&w=1920')"></div>
+                <div class="parallax-section__bg-overlay"></div>
+            </div>
+            <div class="parallax-section__content">
+                <h2 class="parallax-section__title" data-reveal>
+                    Every step you take<br><em>crushes a living thought</em>
+                </h2>
+                <p class="parallax-section__text" data-reveal>
+                    Beneath the forest floor lies the "Wood Wide Web" — a vast mycorrhizal network through which trees share nutrients, water, and chemical signals. A single teaspoon of healthy soil can contain over a mile of mycelial threads, forming one of Earth's most extensive biological networks.
+                </p>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section" id="experience" aria-labelledby="experience-title">
+            <div class="section__container">
+                <div class="section__label" data-reveal>04 — The Experience</div>
+                <h2 class="section__title" data-reveal id="experience-title">
+                    The Three-Phase<br><em>Protocol</em>
+                </h2>
+
+                <div class="timeline" data-reveal>
+                    <div class="timeline__line" aria-hidden="true"></div>
+
+                    <div class="timeline__item" data-reveal>
+                        <div class="timeline__marker" aria-hidden="true">1</div>
+                        <div class="timeline__content">
+                            <h3 class="timeline__title">Preparation</h3>
+                            <span class="timeline__period">1–2 Weeks Before</span>
+                            <p class="timeline__text">
+                                Comprehensive medical and psychological screening ensures participant safety. The preparation phase includes intention journaling, where participants articulate their goals and hopes for the experience. Therapists guide individuals through setting clear, meaningful intentions that anchor the journey.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline__item" data-reveal>
+                        <div class="timeline__marker" aria-hidden="true">2</div>
+                        <div class="timeline__content">
+                            <h3 class="timeline__title">The Journey</h3>
+                            <span class="timeline__period">4–6 Hours</span>
+                            <p class="timeline__text">
+                                Conducted in a carefully controlled, comfortable setting with trained guides present throughout. Drawing from Johns Hopkins University's pioneering research protocols, the session combines psilocybin administration with therapeutic support, music, and a safe, nurturing environment designed to facilitate profound introspection.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline__item" data-reveal>
+                        <div class="timeline__marker" aria-hidden="true">3</div>
+                        <div class="timeline__content">
+                            <h3 class="timeline__title">Integration</h3>
+                            <span class="timeline__period">Weeks Following</span>
+                            <p class="timeline__text">
+                                The integration phase is where lasting change takes root. Through ongoing therapist sessions, participants process their experiences and translate insights into meaningful life changes. Clinical studies demonstrate sustained reductions in depression, anxiety, and existential distress lasting months or even years.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="section stats-section" data-reveal>
+            <div class="section__container">
+                <div class="stats__grid">
+                    <div class="stats__item" data-reveal>
+                        <span class="stats__number" data-count="71">0</span>
+                        <span class="stats__percent">%</span>
+                        <p class="stats__label">Rated as one of the most meaningful experiences of their lives</p>
+                        <span class="stats__source">Johns Hopkins, 2006</span>
+                    </div>
+                    <div class="stats__item" data-reveal>
+                        <span class="stats__number" data-count="200">0</span>
+                        <span class="stats__plus">+</span>
+                        <p class="stats__label">Known species of fungi containing psilocybin compounds</p>
+                        <span class="stats__source">Mycological Research</span>
+                    </div>
+                    <div class="stats__item" data-reveal>
+                        <span class="stats__number" data-count="80">0</span>
+                        <span class="stats__percent">%</span>
+                        <p class="stats__label">Clinically significant decrease in depression scores</p>
+                        <span class="stats__source">Imperial College London, 2016</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="section" id="gallery" aria-labelledby="gallery-title">
+            <div class="section__container">
+                <div class="section__label" data-reveal>05 — Gallery</div>
+                <h2 class="section__title" data-reveal id="gallery-title">
+                    Visions of the<br><em>Fungal Kingdom</em>
+                </h2>
+
+                <div class="gallery__grid" data-reveal>
+                    <div class="gallery__item" data-magnetic>
+                        <img src="https://images.pexels.com/photos/10808021/pexels-photo-10808021.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Detailed macro photograph of psilocybin mushroom cap" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-title">Psilocybe cubensis</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery__item gallery__item--tall" data-magnetic>
+                        <img src="https://images.pexels.com/photos/35280947/pexels-photo-35280947.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Cluster of wild mushrooms in natural habitat" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-title">Forest Floor</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery__item gallery__item--wide" data-magnetic>
+                        <img src="https://images.pexels.com/photos/15249559/pexels-photo-15249559.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mushroom gills showing intricate natural patterns" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-title">Natural Architecture</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery__item gallery__item--large" data-magnetic>
+                        <img src="https://images.pexels.com/photos/35616912/pexels-photo-35616912.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Fungi specimen under laboratory examination" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-title">Scientific Study</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery__item" data-magnetic>
+                        <img src="https://images.pexels.com/photos/28799647/pexels-photo-28799647.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mycelium growth patterns in petri dish" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-title">Mycelium Network</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery__item gallery__item--tall" data-magnetic>
+                        <img src="https://images.pexels.com/photos/28884147/pexels-photo-28884147.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Microscopic view of fungal cellular structures" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-title">Microscopic World</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery__item gallery__item--wide" data-magnetic>
+                        <img src="https://images.pexels.com/photos/35280949/pexels-photo-35280949.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mushroom ecology in forest ecosystem" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-title">Ecosystem</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery__item" data-magnetic>
+                        <img src="https://images.pexels.com/photos/15249559/pexels-photo-15249559.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Psilocybe semilanceata Liberty Cap mushroom" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-title">Liberty Cap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section cta-section" data-reveal>
+            <div class="section__container">
+                <div class="cta__card">
+                    <div class="cta__dot-grid" aria-hidden="true"></div>
+                    <div class="cta__content">
+                        <h2 class="cta__title">
+                            Curiosity is the<br><em>first step</em>
+                        </h2>
+                        <p class="cta__text">
+                            Just as mycelium threads connect distant trees in an underground network of mutual support, understanding psilocybin requires connecting knowledge from chemistry, neuroscience, history, and indigenous wisdom. Begin your journey of learning.
+                        </p>
+                        <div class="cta__buttons">
+                            <a href="https://clinicaltrials.gov/search?intr=psilocybin" class="btn btn--primary" data-magnetic target="_blank" rel="noopener noreferrer">
+                                Explore Research →
+                            </a>
+                            <a href="#science" class="btn btn--secondary" data-magnetic>
+                                Learn More
+                            </a>
+                        </div>
+                        <p class="cta__disclaimer">
+                            This website is for educational purposes only. Psilocybin is a controlled substance in many jurisdictions. Always consult qualified healthcare professionals and follow local laws and regulations.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer__container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <span class="nav__icon" aria-hidden="true">◈</span>
+                        <span class="nav__logo">MYCELIUM</span>
+                    </div>
+                    <p class="footer__tagline">
+                        Illuminating the hidden networks beneath our feet — from mycelium to mind.
+                    </p>
+                </div>
+
+                <div class="footer__links">
+                    <h4 class="footer__heading">Learn</h4>
+                    <ul>
+                        <li><a href="#origin" data-magnetic>Origin</a></li>
+                        <li><a href="#science" data-magnetic>Science</a></li>
+                        <li><a href="#species" data-magnetic>Species</a></li>
+                        <li><a href="#experience" data-magnetic>Experience</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links">
+                    <h4 class="footer__heading">Resources</h4>
+                    <ul>
+                        <li><a href="https://hopkinspsychedelic.org" target="_blank" rel="noopener noreferrer" data-magnetic>Hopkins Research</a></li>
+                        <li><a href="https://www.imperial.ac.uk/centre-neuropsychopharmacology" target="_blank" rel="noopener noreferrer" data-magnetic>Imperial College</a></li>
+                        <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6082376/" target="_blank" rel="noopener noreferrer" data-magnetic>PubMed Database</a></li>
+                        <li><a href="https://maps.org" target="_blank" rel="noopener noreferrer" data-magnetic>MAPS</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links">
+                    <h4 class="footer__heading">Legal</h4>
+                    <ul>
+                        <li><a href="#" data-magnetic>Disclaimer</a></li>
+                        <li><a href="#" data-magnetic>Privacy Policy</a></li>
+                        <li><a href="#" data-magnetic>Terms of Use</a></li>
+                        <li><a href="#" data-magnetic>Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2024 Mycelium. All rights reserved.</p>
+                <p class="footer__bottom-tagline">Illuminating the hidden networks beneath our feet</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="src/js/core/event-bus.js"></script>
+    <script src="src/js/core/state-manager.js"></script>
+    <script src="src/js/core/animation-engine.js"></script>
+    <script src="src/js/components/particle-system.js"></script>
+    <script src="src/js/components/cursor.js"></script>
+    <script src="src/js/components/navigation.js"></script>
+    <script src="src/js/components/scroll-reveal.js"></script>
+    <script src="src/js/components/gallery.js"></script>
+    <script src="src/js/components/counters.js"></script>
+    <script src="src/js/utils/device.js"></script>
+    <script src="src/js/app.js"></script>
+</body>
+</html>
